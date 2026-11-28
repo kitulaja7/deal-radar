@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEAL RADAR — Black Friday &amp; Cyber Monday Deal Finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand-row">
+      <a class="brand" href="#/">DEAL RADAR</a>
+      <span class="live-dot" title="Prices checked live">● LIVE-CHECKED</span>
+    </div>
+    <p class="tagline">Black Friday &amp; Cyber Monday 2026 — every price read at the store or in a deals source that names the store.</p>
+    <p class="stats" id="stats"></p>
+  </div>
+</header>
+<nav class="toolbar" aria-label="Search and filter deals">
+  <input id="q" type="search" placeholder="Search products, stores…" aria-label="Search deals" autocomplete="off">
+  <div class="chips" id="cat-chips" role="group" aria-label="Filter by category"></div>
+  <label class="sel">Store
+    <select id="store-filter" aria-label="Filter by store"></select>
+  </label>
+  <label class="sel">Discount
+    <select id="disc-filter" aria-label="Filter by discount">
+      <option value="0">Any discount</option>
+      <option value="30">30% off or more</option>
+      <option value="50">50% off or more</option>
+      <option value="70">70% off or more</option>
+    </select>
+  </label>
+  <label class="sel">Sort
+    <select id="sort" aria-label="Sort deals">
+      <option value="best">Best deals first</option>
+      <option value="discount">Biggest % off</option>
+      <option value="price">Lowest price</option>
+      <option value="checked">Most recently checked</option>
+    </select>
+  </label>
+</nav>
+<main id="app"></main>
+<footer class="foot">
+  <p id="foot-note"></p>
+  <p>Prices change fast on Black Friday — always confirm the price at the store before you buy. DEAL RADAR lists only deals its maker checked live; a “was” price is the store’s own usual price, and every verdict carries its evidence.</p>
+</footer>
+</body>
+</html>
