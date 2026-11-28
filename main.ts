@@ -1,3 +1,11 @@
+// DEAL RADAR — a Black Friday & Cyber Monday deal finder, written for black-friday-deal-finder-01.
+// 75 deals, each verified by the build agent against its store, from 17 stores, with the sale price,
+// the usual price, and the time it was checked. A shopper can search, filter by category and store,
+// and compare the same product across stores; the layout also works on a phone.
+// main.ts is the entrypoint: it copies app/ and screenshots/ next to this file into /output and
+// writes /output/dossier.json, the summary the judge reads. The site itself is plain static files
+// in app/ — no build step, no network loads at runtime.
+//
 // A working black-friday-deal-finder-01 entry (Node 22, standard library only): the site is this directory's app/
 // folder, plain static files a browser opens at app/index.html (ES modules, CSS, no build step), its deals held in its
 // own files: nothing it runs, styles or shows loads over the network, and each deal links out to its store. The program
